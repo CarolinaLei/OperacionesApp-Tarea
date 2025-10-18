@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="OperacionesApp.MainPage"
+             BackgroundColor="#F3F4F6"
+             Title="Calculadora Simple">
+    
+
+        <VerticalStackLayout Padding="30" Spacing="15" VerticalOptions="Center">
+
+            <Label Text="Calculadora Básica"
+               FontSize="28"
+               HorizontalOptions="Center"
+               TextColor="#4B0082"
+               FontAttributes="Bold"/>
+
+        <Frame Padding="0"
+       CornerRadius="12"
+       BackgroundColor="White"
+       HasShadow="False">
+            <Entry x:Name="txtNumero1"
+           Placeholder="Número 1"
+           Keyboard="Numeric"
+           TextColor="Black"
+           Margin="10,5"/>
+        </Frame>
+
+        <Frame Padding="0"
+       CornerRadius="12"
+       BackgroundColor="White"
+       HasShadow="False">
+            <Entry x:Name="txtNumero2"
+           Placeholder="Número 2"
+           Keyboard="Numeric"
+           TextColor="Black"
+           Margin="10,5"/>
+        </Frame>
+
+
+        <Button Text="➕ Sumar"
+                BackgroundColor="#FFC107"
+                CornerRadius="25"
+                Clicked="BtnSuma_Clicked"/>
+
+            <Button Text="➖ Restar"
+                BackgroundColor="#FF7043"
+                CornerRadius="25"
+                Clicked="BtnResta_Clicked"/>
+
+            <Button Text="✖ Multiplicar"
+                BackgroundColor="#81C784"
+                CornerRadius="25"
+                Clicked="BtnMultiplicar_Clicked"/>
+
+            <Button Text="➗ Dividir"
+                BackgroundColor="#64B5F6"
+                CornerRadius="25"
+                Clicked="BtnDividir_Clicked"/>
+        </VerticalStackLayout>
+    </ContentPage>
+
+
